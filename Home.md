@@ -1,1 +1,1 @@
-Welcome to the CMM wiki!
+[Offene Punkte Liste](Offene Punkte Liste)
