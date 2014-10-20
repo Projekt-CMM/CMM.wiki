@@ -1,18 +1,18 @@
-# Spracherweiterungen
+# programming language improvements
 - **done** do/while
 - **done** () in conditions EBNF?
 - **done** break, continue
 - **done** boolean
-- switch case
+- **done** switch case
 - printf (in EBNF)
 - Arrays übergeben an Funktionen
 - for
 - Zeiger
 
-Eventuell:
-- double (Typkonvertierungen)
+probably:
+- double (typeconvertation)
 
-# Weitere Funktionalitäten
+# other ideas
 - Quests
 - Grafik Ausgabe
 - Konsolen "Grafik"
