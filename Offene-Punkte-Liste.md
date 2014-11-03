@@ -4,7 +4,7 @@
 - **done** break, continue
 - **done** boolean
 - **done** switch case
-- printf (in EBNF)
+- **done** printf (in EBNF)
 - Arrays übergeben an Funktionen
 - for
 - Zeiger
