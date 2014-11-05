@@ -1,8 +1,8 @@
 ### Compiler
 
 * (feature) better error-messages
-* (bug) ```int [length] = a;``` isn't detected (hanged programm)
-* (bug) ``` while( a < lenght)``` incorrect var isn't found
+* ~~(bug) ```int [length] = a;``` isn't detected (hanged programm)~~ _couldn't reproduce_
+* ~~(bug) ``` while( a < lenght)``` incorrect var isn't found~~ _couldn't reproduce_
 * (bug) doesn't check if printf argmuments present (```printf("asfd", 10, , 30```);
 
 ### Interpreter
@@ -18,6 +18,7 @@
 * (feature) hotkey for start
 * (feature) save function during run
 * (feature) C-Compact specific syntax highlighting
+* (feature) more speedup functions (1/10 seconds or more)
 
 #### Debugger
 
