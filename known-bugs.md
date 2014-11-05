@@ -1,14 +1,14 @@
 ### Compiler
 
 * (feature) better error-messages
-* ~~(bug) ```int [length] = a;``` isn't detected (hanged programm)~~ _couldn't reproduce_
-* ~~(bug) ``` while( a < lenght)``` incorrect var isn't found~~ _couldn't reproduce_
+* (invalide) ~~(bug) ```int [length] = a;``` isn't detected (hanged programm)~~ _couldn't reproduce_
+* (invalide) ~~(bug) ``` while( a < lenght)``` incorrect var isn't found~~ _couldn't reproduce_
 * (bug) doesn't check if printf argmuments present (```printf("asfd", 10, , 30```);
 
 ### Interpreter
 
 * (feature) detecting overflow, index out of bounds
-* (bug) Out of bounds exception ```a[i] < a[+1]```
+* (fixed) ~~(bug) Out of bounds exception ```a[i] < a[+1]```~~
 
 ### GUI
 
