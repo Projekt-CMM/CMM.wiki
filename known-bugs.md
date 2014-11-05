@@ -34,7 +34,7 @@
 * (bug) space at the end of the input necessary
 * (bug) crash if nothing is found in the input field (Interpreter:409/Interpreter:490)
 
-### Librarie
+### Library
 
 * (bug) reading long numbers with scanf()
   * (bug) number isn't recognised
