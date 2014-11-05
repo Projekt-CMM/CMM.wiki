@@ -3,6 +3,7 @@
 * (feature) better error-messages
 * (bug) ```int [length] = a;``` isn't detected (hanged programm)
 * (bug) ``` while( a < lenght)``` incorrect var isn't found
+* (bug) doesn't check if printf argmuments present (```printf("asfd", 10, , 30```);
 
 ### Interpreter
 
