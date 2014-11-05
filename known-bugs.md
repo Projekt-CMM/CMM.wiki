@@ -16,6 +16,7 @@
 * (feature) tooltips for puttons (run/break,...)
 * (feature) hotkey for start
 * (feature) save function during run
+* (feature) C-Compact specific syntax highlighting
 
 #### Debugger
 
