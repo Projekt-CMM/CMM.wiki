@@ -12,7 +12,7 @@
 
 ### GUI
 
-* (unknow?): Beim Einlesen Fehler nach Programmcutn nochmal staten beenden, sodass Textfeld wieder bearbeitbar.
+* (bug) after error at input, file has to be compiled and stopped again so that text fields are editable again
 * (feature) better detection of run/break/error/edit (big icon)
 * (feature) tooltips for puttons (run/break,...)
 * (feature) hotkey for start
