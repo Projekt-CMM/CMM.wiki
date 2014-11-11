@@ -7,14 +7,14 @@
 
 ### Interpreter
 
-* (feature) detecting overflow, index out of bounds
+* (partly-fixed) (feature) detecting overflow, index out of bounds
 * (fixed) ~~(bug) out of bounds exception ```a[i] < a[+1]```~~
 
 ### GUI
 
 * (bug) after error at input, file has to be compiled and stopped again so that text fields are editable again
-* (feature) better detection of run/break/error/edit (big icon)
-* (feature) tooltips for buttons (run/break,...)
+* (fixed) ~~(feature) better detection of run/break/error/edit (big icon)~~
+* (fixed) ~~(feature) tooltips for buttons (run/break,...)~~
 * (feature) hotkey for start
 * (feature) save function during run
 * (feature) C-Compact specific syntax highlighting
@@ -31,8 +31,8 @@
 
 #### Input/Output
 
-* (bug) space at the end of the input necessary
-* (bug) crash if nothing is found in the input field (Interpreter:409/Interpreter:490)
+* (fixed) ~~(bug) space at the end of the input necessary~~
+* (fixed) ~~(bug) crash if nothing is found in the input field (Interpreter:409/Interpreter:490)~~
 
 ### Library
 
