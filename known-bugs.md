@@ -1,18 +1,18 @@
 ### Compiler
 
 * (feature) better error-messages
-* (invalid) ~~(bug) ```int [length] = a;``` isn't detected (program crashed)~~ _couldn't be reproduced_
-* (invalid) ~~(bug) ``` while( a < lenght)``` incorrect var isn't found~~ _couldn't be reproduced_
+* (fixed) ~~(bug) ```int [length] = a;``` isn't detected (program crashed)~~
+* (fixed) ~~(bug) ``` while( a < length)``` incorrect var isn't found~~
 * (bug) doesn't check if printf argmuments present (```printf("asfd", 10, , 30```);
 
 ### Interpreter
 
-* (partly-fixed) (feature) detecting overflow, index out of bounds
+* (fixed) ~~(feature) detecting overflow, index out of bounds~~
 * (fixed) ~~(bug) out of bounds exception ```a[i] < a[+1]```~~
 
 ### GUI
 
-* (bug) after error at input, file has to be compiled and stopped again so that text fields are editable again
+* (fixed) ~~(bug) after error at input, file has to be compiled and stopped again so that text fields are editable again~~
 * (fixed) ~~(feature) better detection of run/break/error/edit (big icon)~~
 * (fixed) ~~(feature) tooltips for buttons (run/break,...)~~
 * (feature) hotkey for start
