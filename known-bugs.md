@@ -3,7 +3,7 @@
 * (feature) better error-messages
 * (fixed) ~~(bug) ```int [length] = a;``` isn't detected (program crashed)~~
 * (fixed) ~~(bug) ``` while( a < length)``` incorrect var isn't found~~
-* (bug) doesn't check if printf argmuments present (```printf("asfd", 10, , 30```);
+* (fixed) ~~(bug) doesn't check if printf argmuments present (```printf("asfd", 10, , 30```);~~
 
 ### Interpreter
 
