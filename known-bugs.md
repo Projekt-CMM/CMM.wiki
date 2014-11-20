@@ -22,10 +22,10 @@
 
 #### Debugger
 
-* (bug) it is possible to go into a library-function (by pausing while jumping over library function)
+* (fixed) ~~(bug) it is possible to go into a library-function (by pausing while jumping over library function)~~
 * (feature) still showing variables at the end of the programm 
-* (bug) only jump over for lib-functions (not logical)
-* (feature) initialize variables during start
+* (fixed) ~~(bug) only jump over for lib-functions (not logical)~~
+* (fixed) ~~(feature) initialize variables during start~~
 * (feature) don't collapse variable tree table during function call
 * (bug) ```#include<asdf.cmm>``` doesn't work (space required)
 
@@ -36,8 +36,8 @@
 
 ### Library
 
-* (bug) reading long numbers with scanf()
+* (fixed) ~~(bug) reading long numbers with scanf()~~
   * (bug) number isn't recognised
-  * (feature) int-overflow -> interpreter
+  * (fixed) ~~(feature) int-overflow -> interpreter~~
   * (feature) multible spaces
 * (fixed) ~~(feature) hide constants of librarys~~
