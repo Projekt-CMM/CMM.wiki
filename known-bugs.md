@@ -40,4 +40,4 @@
   * (bug) number isn't recognised
   * (feature) int-overflow -> interpreter
   * (feature) multible spaces
-* (feature) hide constants of librarys
+* (fixed) ~~(feature) hide constants of librarys~~
