@@ -1,6 +1,6 @@
 ### Compiler
 
-* (feature) better error-messages
+* (feature) ~~better error-messages~~
 * (fixed) ~~(bug) ```int [length] = a;``` isn't detected (program crashed)~~
 * (fixed) ~~(bug) ``` while( a < length)``` incorrect var isn't found~~
 * (fixed) ~~(bug) doesn't check if printf argmuments present (```printf("asfd", 10, , 30```);~~
@@ -16,9 +16,9 @@
 * (fixed) ~~(feature) better detection of run/break/error/edit (big icon)~~
 * (fixed) ~~(feature) tooltips for buttons (run/break,...)~~
 * (feature) hotkey for start
-* (feature) save function during run
-* (feature) C-Compact specific syntax highlighting
-* (feature) faster debugger steps (1/10 seconds or more)
+* (feature) ~~save function during run~~
+* (feature) ~~C-Compact specific syntax highlighting~~
+* (feature) ~~faster debugger steps (1/10 seconds or more)~~
 
 #### Debugger
 
