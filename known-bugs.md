@@ -27,7 +27,7 @@
 * (fixed) ~~(bug) only jump over for lib-functions (not logical)~~
 * (fixed) ~~(feature) initialize variables during start~~
 * (feature) don't collapse variable tree table during function call
-* (bug) ```#include<asdf.cmm>``` doesn't work (space required)
+* (bug) ~~```#include<asdf.cmm>``` doesn't work (space required)~~
 
 #### Input/Output
 
@@ -37,7 +37,7 @@
 ### Library
 
 * (fixed) ~~(bug) reading long numbers with scanf()~~
-  * (bug) number isn't recognised
+  * (bug) ~~number isn't recognised~~
   * (fixed) ~~(feature) int-overflow -> interpreter~~
   * (feature) multible spaces
 * (fixed) ~~(feature) hide constants of librarys~~
