@@ -2,8 +2,8 @@
 
 ### Compiler
 
-* (bug) it is possible to define new print functions!
-* (bug) cannot handle forward declaration with arrays
+* (fixed) ~~(bug) it is possible to define new print functions!~~
+* (fixed) ~~(bug) cannot handle forward declaration with arrays~~
 * (bug) rpar expected = instead of == inside if function
 * (feature) using c array delaration style
 
@@ -29,7 +29,7 @@
 #### Debugger
 
 * (feature) interpreter error allways show line 0
-* (information) using of debug mode doesn't goes without saying
+* (information) using of debug mode is not clear for the user
 
 #### Input/Output
 
