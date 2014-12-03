@@ -28,8 +28,8 @@
 
 #### Debugger
 
-* (feature) interpreter error allways show line 0
-* (information) using of debug mode is not clear for the user
+* (fixed) ~~(feature) interpreter error allways show line 0~~
+* (information) using of debugger is not clear for the user
 
 #### Input/Output
 
