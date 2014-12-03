@@ -1,6 +1,49 @@
+## 2. trial (5.11.2014)
+
 ### Compiler
 
-* (feature) ~~better error-messages~~
+* (bug) it is possible to define new print functions!
+* (bug) cannot handle forward declaration with arrays
+* (bug) rpar expected = instead of == inside if function
+* (feature) using c array delaration style
+
+### Interpreter
+
+* (feature) show variable which is not initialized
+
+### GUI
+
+* (feature) if no filename specified in dialog -> error
+* (bug) library declared functions write into the input pannel (also non library functions!)
+* (feature) version history
+* (bug) description between play and step buttons is replaced together during run
+
+#### Error-Messages
+
+* (feature) .* not found (add info for not defined variable)
+* (feature) .* not found (probably line under the error message)
+* (feature) "}" expected (probably also if only array index is called)
+* (feature) is not an array
+* (bug) no input data message while input data is present
+
+#### Debugger
+
+* (feature) interpreter error allways show line 0
+* (information) using of debug mode doesn't goes without saying
+
+#### Input/Output
+
+* (bug) first character in input table is duplicied (0 1 2 to 0 0 1 2)(probably library bug?)
+
+### Library
+
+* (feature) scanf, using "," as split character (look how c handle that)
+
+## 1. trial (5.11.2014)
+
+### Compiler
+
+* (fixed) ~~(feature) better error-messages~~
 * (fixed) ~~(bug) ```int [length] = a;``` isn't detected (program crashed)~~
 * (fixed) ~~(bug) ``` while( a < length)``` incorrect var isn't found~~
 * (fixed) ~~(bug) doesn't check if printf argmuments present (```printf("asfd", 10, , 30```);~~
@@ -16,9 +59,9 @@
 * (fixed) ~~(feature) better detection of run/break/error/edit (big icon)~~
 * (fixed) ~~(feature) tooltips for buttons (run/break,...)~~
 * (feature) hotkey for start
-* (feature) ~~save function during run~~
-* (feature) ~~C-Compact specific syntax highlighting~~
-* (feature) ~~faster debugger steps (1/10 seconds or more)~~
+* (fixed) ~~(feature) save function during run~~
+* (fixed) ~~(feature) C-Compact specific syntax highlighting~~
+* (fixed) ~~(feature) faster debugger steps (1/10 seconds or more)~~
 
 #### Debugger
 
@@ -27,7 +70,7 @@
 * (fixed) ~~(bug) only jump over for lib-functions (not logical)~~
 * (fixed) ~~(feature) initialize variables during start~~
 * (feature) don't collapse variable tree table during function call
-* (bug) ~~```#include<asdf.cmm>``` doesn't work (space required)~~
+* (fixed) ~~(bug) ```#include<asdf.cmm>``` doesn't work (space required)~~
 
 #### Input/Output
 
@@ -37,7 +80,7 @@
 ### Library
 
 * (fixed) ~~(bug) reading long numbers with scanf()~~
-  * (bug) ~~number isn't recognised~~
+  * (fixed) ~~(bug) number isn't recognised~~
   * (fixed) ~~(feature) int-overflow -> interpreter~~
   * (feature) multible spaces
 * (fixed) ~~(feature) hide constants of librarys~~
