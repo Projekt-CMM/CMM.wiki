@@ -20,10 +20,10 @@
 
 #### Error-Messages
 
-* (feature) .* not found (add info for not defined variable)
-* (feature) .* not found (probably line under the error message)
-* (feature) "}" expected (probably also if only array index is called)
-* (feature) is not an array
+* (fixed) ~~(feature) .* not found (add info for not defined variable)~~
+* (fixed) ~~(feature) .* not found (probably line under the error message)~~
+* (fixed) ~~(feature) "}" expected (probably also if only array index is called)~~
+* (fixed) ~~(feature) is not an array~~
 * (bug) no input data message while input data is present
 
 #### Debugger
