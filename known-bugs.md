@@ -5,6 +5,7 @@
 * (fixed) ~~(bug) it is possible to define new print functions!~~
 * (fixed) ~~(bug) cannot handle forward declaration with arrays~~
 * (bug) rpar expected = instead of == inside if function
+* (bug) defining variables in while() won't work
 * (feature) using c array delaration style
 
 ### Interpreter
