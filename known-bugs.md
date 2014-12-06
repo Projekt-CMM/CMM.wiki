@@ -2,10 +2,10 @@
 
 ### Compiler
 
-* (fixed) ~~(bug) it is possible to define new print functions!~~
+* (fixed) ~~(bug) it is possible to define new print functions~~
 * (fixed) ~~(bug) cannot handle forward declaration with arrays~~
 * (bug) rpar expected = instead of == inside if function
-* (bug) defining variables in while() won't work
+* (bug) defining variables in while() does not work
 * (feature) using c array delaration style
 
 ### Interpreter
@@ -15,9 +15,9 @@
 ### GUI
 
 * (feature) if no filename specified in dialog -> error
-* (bug) library declared functions write into the input pannel (also non library functions!)
+* (bug) ~~library declared functions write into the input pannel (also non library functions!)~~
 * (feature) version history
-* (bug) description between play and step buttons is replaced together during run
+* (bug) ~~description between play and step buttons is replaced together during run~~
 
 #### Error-Messages
 
@@ -30,7 +30,7 @@
 #### Debugger
 
 * (fixed) ~~(feature) interpreter error allways show line 0~~
-* (information) using of debugger is not clear for the user
+* (information) uasge of debugger is not clear to all users
 
 #### Input/Output
 
@@ -83,5 +83,5 @@
 * (fixed) ~~(bug) reading long numbers with scanf()~~
   * (fixed) ~~(bug) number isn't recognised~~
   * (fixed) ~~(feature) int-overflow -> interpreter~~
-  * (feature) multible spaces
+  * (feature) ~~multible spaces~~ [fixed with new preprocessor]
 * (fixed) ~~(feature) hide constants of librarys~~
