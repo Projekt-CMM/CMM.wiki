@@ -6,7 +6,7 @@
 - **done** switch case
 - **done** printf (in EBNF)
 - **done** Arrays übergeben an Funktionen
-- for
+- **done** for
 - Zeiger
 
 probably:
