@@ -34,7 +34,7 @@
 
 #### Input/Output
 
-* (bug) first character in input table is duplicied (0 1 2 to 0 0 1 2)(probably library bug?)
+* (fixed) ~~(bug) first character in input table is duplicied (0 1 2 to 0 0 1 2)(probably library bug?)~~
 
 ### Library
 
