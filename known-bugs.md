@@ -6,7 +6,7 @@
 * (fixed) ~~(bug) cannot handle forward declaration with arrays~~
 * (bug) rpar expected = instead of == inside if function
 * (bug) defining variables in while() does not work
-* (feature) using c array delaration style
+* (fixed) ~~(feature) using c array delaration style~~
 
 ### Interpreter
 
@@ -30,7 +30,7 @@
 #### Debugger
 
 * (fixed) ~~(feature) interpreter error allways show line 0~~
-* (information) uasge of debugger is not clear to all users
+* (information) usage of debugger is not clear to all users
 
 #### Input/Output
 
