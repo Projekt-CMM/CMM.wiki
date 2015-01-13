@@ -6,7 +6,7 @@
 * (fixed) ~~(bug) cannot handle forward declaration with arrays~~
 * (bug) rpar expected = instead of == inside if function
 * (bug) defining variables in while() does not work
-* (bug) reference to multi-dimmenstion arrays doesn't work
+* (fixed) ~~(bug) reference to multi-dimmenstion arrays doesn't work~~
 * (fixed) ~~(feature) using c array delaration style~~
 
 ### Interpreter
