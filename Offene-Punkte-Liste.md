@@ -7,6 +7,8 @@
 - **done** printf (in EBNF)
 - **done** Arrays übergeben an Funktionen
 - **done** for
+- Strukturen übergeben und zurückgeben
+- Strukturen zuweisen
 - Zeiger
 
 probably:
