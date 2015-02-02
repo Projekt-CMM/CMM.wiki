@@ -8,7 +8,9 @@
 - **done** Arrays übergeben an Funktionen
 - **done** for
 - Strukturen übergeben und zurückgeben
-- Strukturen zuweisen
+- **done** Strukturen zuweisen
+- Spaltennummer bei assign. speichern
+- rückgabewert zwischenspeichern für GUI
 - Zeiger
 
 probably:
