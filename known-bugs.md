@@ -19,6 +19,7 @@
 * (bug) ~~library declared functions write into the input pannel (also non library functions!)~~
 * (feature) version history
 * (bug) ~~description between play and step buttons is replaced together during run~~
+* (bug) cannot safe file if overflow-error is called before
 
 #### Error-Messages
 
