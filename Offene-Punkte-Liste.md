@@ -13,6 +13,7 @@
 - rückgabewert zwischenspeichern für GUI
 - Zeiger
 - Tests (andere methode wie main als root-node aufrufen)
+- Stack zurückgeben bei Interpreterfehler
 
 probably:
 - double (typeconvertation)
