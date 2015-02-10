@@ -12,6 +12,8 @@ http://its.fh-salzburg.ac.at/aktuelles/its-award/its-project-award/
 
 #### Ziel des Projekts
 
+Unser Projekt beschäftigt sich mit der Entwicklung einer Integrierten Entwicklungsumgebung (IDE) für Programmieranfänger. Bishe
+
 * Entwicklung einer kompletten IDE in welcher Programmieranfänger spielerisch die Entwicklung einfacher Programme erlernen.
 
 #### Lösungsansatz/-weg
