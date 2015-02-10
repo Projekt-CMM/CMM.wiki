@@ -12,7 +12,9 @@ http://its.fh-salzburg.ac.at/aktuelles/its-award/its-project-award/
 
 #### Ziel des Projekts
 
-Unser Projekt beschäftigt sich mit der Entwicklung einer Integrierten Entwicklungsumgebung (IDE) für Programmieranfänger. Bishe
+Unser Projekt beschäftigt sich mit der Entwicklung einer Integrierten Entwicklungsumgebung (IDE) für Programmieranfänger. Bisher erlernen Schüler die Entwicklung von Programmen auf Entwicklungsumgebungen, welche dazu ausgelegt sind alle Bedürfnissen eines Programmierers gerecht zu werden. Anfängern wird dadurch aber der Einstieg in die Programmentwicklung erschwert, da sich diese zuerst in eine umfangreiche Enticklungsumgebung einarbeiten müssen.
+
+C-Compact soll diese Problem lösen und einen Einstieg in die Softwareentwicklung ermöglichen, welcher ohne umfangreiche Installationen oder überfrachteten User-Interfaces auskommt.
 
 * Entwicklung einer kompletten IDE in welcher Programmieranfänger spielerisch die Entwicklung einfacher Programme erlernen.
 
