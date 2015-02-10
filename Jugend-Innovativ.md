@@ -1,4 +1,4 @@
-Für Firmen ist es schwierig, gut ausgebildete Progeammierer zu
+Für Firmen ist es schwierig, gut ausgebildete Programmierer zu
 finden, eine Reihe von Stellen bleiben unbesetzt. Etliche Firmen
 werden dadurch daran gehindert, zu expandieren oder wichtige
 Aufträge anzunehmen.
