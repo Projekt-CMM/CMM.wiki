@@ -10,6 +10,7 @@
 - Strukturen übergeben und zurückgeben
 - **done** Strukturen zuweisen
 - Spaltennummer bei assign. speichern
+- variablen während der Laufzeit ändern
 - rückgabewert zwischenspeichern für GUI
 - Zeiger
 - Tests (andere methode wie main als root-node aufrufen)
