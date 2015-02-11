@@ -18,6 +18,7 @@
 - Tests (andere methode wie main als root-node aufrufen)
 - Stack zurückgeben bei Interpreterfehler
 - rekursionen besser visualisieren (abbau des Stacks)
+- zyklische includes ohne #ifdef?
 
 probably:
 - double (typeconvertation)
