@@ -11,7 +11,7 @@
 
 ### Interpreter
 
-* (fixed) ~~(feature) show variable which is not initialized~~ (todo) also for arrays
+* (fixed) ~~(feature) show variable which is not initialized~~
 
 ### GUI
 
