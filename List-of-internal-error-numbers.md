@@ -40,3 +40,12 @@ This error may occur in the following cases:
 * The directory given for saving the current file does not exist
 * The given directory refers to a storage medium that has been removed
 * The program does not have the permission to write to the given location (eg when writing to root directory)
+
+### 2011, 2012 - Could not read file
+C Compact tried to open a file which does not exist. This error also occurs when the file is not readable.
+Meaning of the error code:
+* 2011: C Compact tired to open the latest file
+* 2012: C Compact tried to open a file selected with "File" -> "Open"
+
+### 2013 - Could not read library file
+This is a rather formal error number as it is never displayed in an error message directly. When the preprocessor tries to open a file and that file is not readable or the system denies the premission to read that file, this error si displayed as error description in the main GUI oc C Compact.
