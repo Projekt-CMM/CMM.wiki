@@ -1,0 +1,33 @@
+Errors in the user's source code, for example compiler or runtime errors, are caught by try/catch constructions. Then the user gets a detailed description of the error and possible reasons.
+However, this error management can not handle errors caused by missing files, permission errors or internal crashes. Therefore, we introduced error numbers that refer to a certain problem. All known internal errors are listed below.
+
+# 1xxx - Description documents missing or corrupted
+## 10xx - Error description problems
+These problems originate from missing or corrupted files in the folder "error" in the C Compact directory.
+
+### 1001 - Error table is missing
+This error occurs when the file "error/table.xml" in the C Comapct directory could not be found or it is unreadable. Consequently, error descriptions for the user's source code won't work.
+
+-> Caused by IOException
+
+### 1002, 1003 - Error table data has been modified
+The contents of the file "error/table.xml" have been modified so the data is invalid.
+
+-> Caused by ParserException (1002), SAXException (1003)
+
+### 1011 - Error description style information is missing
+This error occurs when the file "error/style.css" in the C Comapct directory could not be found or it is unreadable. This error does not necessarily show up as message, eventually the error document is just shown as plain text.
+
+-> Caused by IOException
+
+### 1012 - Error description style information is invalid
+The file "error/stlye.css" is empty or its contents are no style information according to CSS standards.
+
+-> Caused when style information is null
+
+### 1021 - Error description document is missing
+In this case, there has been a compiler/interpreter/preprocessor error, which occurs when the user types invalid code into the source code text field and tries to run it. Usually, an error description would show in the right part of C Compact's GUI. However, the document containing this description had not been found. This can have two reasons:
+* C Comapct is using a language translation that does not contain this error description
+* The error description document(s), located in "error", have been deleted
+
+-> Caused by IOException
