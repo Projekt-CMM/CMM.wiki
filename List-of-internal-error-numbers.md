@@ -1,7 +1,7 @@
 Errors in the user's source code, for example compiler or runtime errors, are caught by try/catch constructions. Then the user gets a detailed description of the error and possible reasons.
 However, this error management can not handle errors caused by missing files, permission errors or internal crashes. Therefore, we introduced error numbers that refer to a certain problem. All known internal errors are listed below.
 
-# 1xxx - Description documents missing or corrupted
+## 1xxx - Description documents missing or corrupted
 These problems originate from missing or corrupted files in the folder "error" in the C Compact directory.
 
 ### 1001 - Error table is missing
