@@ -31,3 +31,12 @@ In this case, there has been a compiler/interpreter/preprocessor error, which oc
 * The error description document(s), located in "error", have been deleted
 
 -> Caused by IOException
+
+## 2xxx - Source code file exceptions
+These error numbers refer to prblems when saveing or loading files.
+
+### 2001 - Could not save file
+This error may occur in the following cases:
+* The directory given for saving the current file does not exist
+* The given directory refers to a storage medium that has been removed
+* The program does not have the permission to write to the given location (eg when writing to root directory)
