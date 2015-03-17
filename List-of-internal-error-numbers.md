@@ -48,3 +48,8 @@ Meaning of the error code:
 
 ### 2013 - Could not read library file
 This is a rather formal error number as it is never displayed in an error message directly. When the preprocessor tries to open a file and that file is not readable or the system denies the premission to read that file, this error si displayed as error description in the main GUI oc C Compact.
+
+### 2014 - Could not open default quest code
+Some quests have a default code which appears when the user starts the quest. This code is saved in "default.cmm" in the quest directory. If there is a problem with that file, this error occurs. Note that this error does not show up when the file "default.cmm" does not exist.
+
+-> Caused by IOException
