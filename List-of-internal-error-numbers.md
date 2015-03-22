@@ -32,7 +32,7 @@ In this case, there has been a compiler/interpreter/preprocessor error, which oc
 -> Caused by IOException
 
 ## 2xxx - Source code file exceptions
-These error numbers refer to prblems when saveing or loading files.
+These error numbers refer to problems when saving or loading files.
 
 ### 2001 - Could not save file
 This error may occur in the following cases:
@@ -53,3 +53,13 @@ This is a rather formal error number as it is never displayed in an error messag
 Some quests have a default code which appears when the user starts the quest. This code is saved in "default.cmm" in the quest directory. If there is a problem with that file, this error occurs. Note that this error does not show up when the file "default.cmm" does not exist.
 
 -> Caused by IOException
+
+## 9xxx - Hardware and connection problems
+
+### 9001 - Could not print
+This error occurs when you try to print the source code and there is a problem with the printer. To solve problems:
+* Make sure your printer is switched on and it is attached to your computer
+* Make sure you have the correct printer drivers installed
+* Try if you can print with any other program (eg. a text editor)
+
+-> Caused by PrinterException
