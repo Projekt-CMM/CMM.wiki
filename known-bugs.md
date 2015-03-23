@@ -1,3 +1,32 @@
+## 3. trial (18.03.2015)
+
+### Compiler
+
+* (feature) array declaration: ```a[8] = {3};```
+* (bug) ```int a, b, c=3``` is not working
+* (bug) ``` int o=0909;``` -->  overflow error (no octal number)
+
+### Interpreter
+
+* (bug) crash inside endless loop
+* (bug) ```atoi(scanf())``` --> using non defined variable
+
+### Preprocessor
+
+* (bug) wrong error message if include is not found
+
+### GUI
+
+* (bug) wrong linenumber of an error is displayed, if #include are present 
+* (bug) tooltip for control elements is hiding buttons
+
+#### Error-Messages
+
+* (feature) ```void out(int a[]); {}``` unknow error?
+* (feature) ```void in(int a[10]); {}``` unknow error?
+* (bug) ```while(n=9)``` --> opening brace forgotten
+* (feature) int is not a constant (no error text)
+
 ## 2. trial (3.12.2014)
 
 ### Compiler
