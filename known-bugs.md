@@ -16,8 +16,8 @@
 
 ### GUI
 
-* (bug) wrong linenumber of an error is displayed, if #include are present 
-* (bug) tooltip for control elements is hiding buttons
+* (fixed)~~(bug) wrong linenumber of an error is displayed, if #include are present~~
+* (fixed)~~(bug) tooltip for control elements is hiding buttons~~
 
 #### Error-Messages
 
