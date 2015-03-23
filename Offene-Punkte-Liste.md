@@ -12,13 +12,13 @@
 - Spaltennummer bei assign. speichern
 - variablen während der Laufzeit ändern
 - array-element änderung anzeigen (array-fenster)
-- rückgabewert zwischenspeichern für GUI
+- **done** rückgabewert zwischenspeichern für GUI
 - Iterationen zählen (Anzahl der durchlaufenen Befehle)
 - Zeiger
 - Tests (andere methode wie main als root-node aufrufen)
 - Stack zurückgeben bei Interpreterfehler
 - **done** rekursionen besser visualisieren (abbau des Stacks)
-- zyklische includes ohne #ifdef?
+- **done** zyklische includes ohne #ifdef?
 
 probably:
 - double (typeconvertation)
