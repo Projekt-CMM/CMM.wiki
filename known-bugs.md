@@ -2,7 +2,7 @@
 
 ### Compiler
 
-* (feature) array declaration: ```a[8] = {3};```
+* (fixed) ~~(feature) array declaration: ```a[8] = {3};```~~
 * (fixed) ~~(bug) ```int a, b, c=3``` is not working~~
 
 ### Interpreter
