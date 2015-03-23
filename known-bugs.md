@@ -12,7 +12,7 @@
 
 ### Preprocessor
 
-* (bug) wrong error message if include is not found
+* (fixed) ~~(bug) wrong error message if include is not found~~
 
 ### GUI
 
