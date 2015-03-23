@@ -4,7 +4,6 @@
 
 * (feature) array declaration: ```a[8] = {3};```
 * (fixed) ~~(bug) ```int a, b, c=3``` is not working~~
-* (bug) ``` int o=0909;``` -->  overflow error (no octal number)
 
 ### Interpreter
 
@@ -26,6 +25,7 @@
 * (feature) ```void in(int a[10]); {}``` unknow error?
 * (bug) ```while(n=9)``` --> opening brace forgotten
 * (feature) int is not a constant (no error text)
+* (fixed) ~~(bug) ``` int o=0909;``` -->  overflow error (no octal number)~~
 
 ## 2. trial (3.12.2014)
 
