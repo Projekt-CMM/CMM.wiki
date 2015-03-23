@@ -3,7 +3,7 @@
 ### Compiler
 
 * (feature) array declaration: ```a[8] = {3};```
-* (bug) ```int a, b, c=3``` is not working
+* (fixed) ~~(bug) ```int a, b, c=3``` is not working~~
 * (bug) ``` int o=0909;``` -->  overflow error (no octal number)
 
 ### Interpreter
