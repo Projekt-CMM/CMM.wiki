@@ -7,8 +7,8 @@
 
 ### Interpreter
 
-* (bug) crash inside endless loop
-* (bug) ```atoi(scanf())``` --> using non defined variable
+* (not reproduceable)~~(bug) crash inside endless loop~~
+* (not reproduceable)~~(bug) ```atoi(scanf())``` --> using non defined variable~~
 
 ### Preprocessor
 
