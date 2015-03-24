@@ -21,10 +21,10 @@
 
 #### Error-Messages
 
-* (feature) ```void out(int a[]); {}``` unknow error?
-* (feature) ```void in(int a[10]); {}``` unknow error?
+* (fixed)~~(feature) ```void out(int a[]); {}``` unknow error?~~
+* (fixed)~~(feature) ```void in(int a[10]); {}``` unknow error?~~
 * (bug) ```while(n=9)``` --> opening brace forgotten
-* (feature) int is not a constant (no error text)
+* (fixed)~~(feature) int is not a constant (no error text)~~
 * (fixed) ~~(bug) ``` int o=0909;``` -->  overflow error (no octal number)~~
 
 ## 2. trial (3.12.2014)
