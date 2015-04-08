@@ -1,7 +1,7 @@
 Errors in the user's source code, for example compiler or runtime errors, are caught by try/catch constructions. Then the user gets a detailed description of the error and possible reasons.
 However, this error management can not handle errors caused by missing files, permission errors or internal crashes. Therefore, we introduced error numbers that refer to a certain problem. All known internal errors are listed below.
 
-## 1xxx - Description documents missing or corrupted
+## 1xxx - Description Documents Missing or Corrupted
 These problems originate from missing or corrupted files in the folder "error" in the C Compact directory.
 
 ### 1001 - Error table is missing
@@ -31,7 +31,7 @@ In this case, there has been a compiler/interpreter/preprocessor error, which oc
 
 -> Caused by IOException
 
-## 2xxx - Source code file exceptions
+## 2xxx - Source Code File Exceptions
 These error numbers refer to problems when saving or loading files.
 
 ### 2001 - Could not save file
@@ -54,7 +54,20 @@ Some quests have a default code which appears when the user starts the quest. Th
 
 -> Caused by IOException
 
-## 9xxx - Hardware and connection problems
+## 3xxx - Quest Testing Problems
+All errors beginning with 3 (errors in this chapter) originate from problems in quest packages or quests. The errors show up when the user tries to run a quest test. Consequently, errors of the form 3xxx are no bug in C Compact.
+
+#3001 - Proprocessor Exception
+
+#3002 - IOException in Preprocessor
+
+#3003 - Unknown Exception in Preprocessor
+
+#3004 - Compiler Crash
+
+#3005 - Compiler error
+
+## 9xxx - Hardware and Connection Problems
 
 ### 9001 - Could not print
 This error occurs when you try to print the source code and there is a problem with the printer. To solve problems:
