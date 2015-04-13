@@ -43,7 +43,7 @@ This error may occur in the following cases:
 ### 2011, 2012 - Could not read file
 C Compact tried to open a file which does not exist. This error also occurs when the file is not readable.
 Meaning of the error code:
-* 2011: C Compact tired to open the latest file
+* [inactive] 2011: C Compact tired to open the latest file
 * 2012: C Compact tried to open a file selected with "File" -> "Open"
 
 ### 2013 - Could not read library file
@@ -59,7 +59,7 @@ All errors beginning with 3 (errors in this chapter) originate from problems in 
 
 #3001 - Proprocessor Exception
 
-#3002 - IOException in Preprocessor
+#[inactive] 3002 - IOException in Preprocessor
 
 #3003 - Unknown Exception in Preprocessor
 
