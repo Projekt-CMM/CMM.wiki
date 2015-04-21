@@ -1,3 +1,42 @@
+## 4. trial (21.04.2015)
+
+### Compiler
+
+* (bug) NullPointerExceptionParser.java:1360
+
+### GUI
+
+* (feature) show message if java-version is to old
+* (bug) unicode errors when using Windows 10
+* (bug) some unicode errors in error messages and quests
+* (bug) gui is partly black (force repaint event of gui regulary to fix it)
+* (bug) showing error: ```uninitialized variable``` after changing from quest to normal mode
+* (fixed) ~~(bug) catch compiler error in GUIDebugPanel~~
+
+### Quest
+
+* (feature) loading input data while opening quest
+* (bug) showing last quest instead of default.cmm (windows 10)
+* (feature) reset test-panel if program is running without ```test quest```
+* (bug) force collision in lotto quest
+* (fixed) ~~(bug) safe profile while creating, not while closing of programm~~
+* (bug) quest test is not stopable some times (especially while runtime errors)
+* (bug) if quest is enabled at start, show Test button
+* (feature) better default image
+* (fixed) ~~(bug) locked quest cannot finished~~
+* (feature) reset quest
+
+#### Error-Messages
+
+* (feature) ```ìnvalide Command``` when writing ```print{'a'};```
+* (feature) ```index must be an int```
+* (bug) add error message if there is not enough input data available.
+
+### Library
+
+* (fixed) ~~(bug) stdlib:107 to big index chosen~~
+* (feature) detecting multible spaces inside the input data
+
 ## 3. trial (18.03.2015)
 
 ### Compiler
