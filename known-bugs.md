@@ -21,8 +21,8 @@
 * (bug) force collision in lotto quest
 * (fixed) ~~(bug) safe profile while creating, not while closing of programm~~
 * (bug) quest test is not stopable some times (especially while runtime errors)
-* (fixed) if quest is enabled at start, show Test button
-* (fixed) better default image
+* (fixed) ~~if quest is enabled at start, show Test button~~
+* (fixed) ~~better default image~~
 * (fixed) ~~(bug) locked quest cannot finished~~
 * (feature) reset quest
 
