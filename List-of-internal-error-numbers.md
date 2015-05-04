@@ -59,7 +59,7 @@ All errors beginning with 3 (errors in this chapter) originate from problems in 
 
 ### 3001 - Proprocessor Exception
 
-#[inactive] 3002 - IOException in Preprocessor
+### [inactive] 3002 - IOException in Preprocessor
 
 ### 3003 - Unknown Exception in Preprocessor
 
