@@ -57,15 +57,15 @@ Some quests have a default code which appears when the user starts the quest. Th
 ## 3xxx - Quest Testing Problems
 All errors beginning with 3 (errors in this chapter) originate from problems in quest packages or quests. The errors show up when the user tries to run a quest test. Consequently, errors of the form 3xxx are no bug in C Compact.
 
-#3001 - Proprocessor Exception
+### 3001 - Proprocessor Exception
 
 #[inactive] 3002 - IOException in Preprocessor
 
-#3003 - Unknown Exception in Preprocessor
+### 3003 - Unknown Exception in Preprocessor
 
-#3004 - Compiler Crash
+### 3004 - Compiler Crash
 
-#3005 - Compiler error
+### 3005 - Compiler error
 
 ## 9xxx - Hardware and Connection Problems
 
